@@ -1,0 +1,7 @@
+A=[[1,2],[3,4]]
+sum=0
+for i in range(2):
+    for j in range(2):
+        if i == j:
+            sum+=A[i][i]
+print(sum)

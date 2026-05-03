@@ -1,0 +1,7 @@
+A=[[1,2],[3,4]]
+C=[[0,0],[0,0]]
+for i in range(2):
+    for j in range(2):
+        C[i][j]+=A[i][j]*2
+for row in C:
+    print(row)

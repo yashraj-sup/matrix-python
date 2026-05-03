@@ -1,0 +1,10 @@
+A=[[1,2],[3,4]]
+flag=True
+for i in range(2):
+    for j in range(2):
+        if j<i and A[i][j]!=0:
+            flag=False
+if flag==True:
+    print("upper triangular matrix")
+else:
+    print("not an upper triangular matrix")

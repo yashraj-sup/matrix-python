@@ -1,0 +1,11 @@
+A=[[1,0],[2,4]]
+flag=True
+for i in range(2):
+    for j in range(2):
+        if  j>i and A[i][j]!=0:
+            flag=False
+if flag==True:
+    print('lower triangular matrix')
+else:
+    print('not a lower triangular matrix')
+        

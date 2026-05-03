@@ -1,0 +1,10 @@
+A=[[0,0],[0,0]]
+zero_count=0
+for i in range(2):
+    for j in range(2):
+        if A[i][j]==0:
+            zero_count+=1
+if zero_count==4:
+    print("zero matrix")
+else:
+    print("Not a zero matrix")

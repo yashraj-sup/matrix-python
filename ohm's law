@@ -1,0 +1,4 @@
+resistance=int(input("Enter a number:"))
+current=int(input("Enter a number:"))
+voltage=resistance*current
+print(voltage)

@@ -1,0 +1,6 @@
+name=input("Enter a name:")
+address=input("Enter a name:")
+phone_no=int(input("Enter a number:"))
+print(name)
+print(address)
+print(phone_no)

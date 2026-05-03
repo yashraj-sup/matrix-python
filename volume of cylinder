@@ -1,0 +1,4 @@
+radius=float(input("Enter a number:"))
+height=float(input("Enter a number:"))
+volume=3.14*radius**2*height
+print(volume)

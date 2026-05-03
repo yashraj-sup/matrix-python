@@ -1,0 +1,4 @@
+a=input("Enter a number:")
+print(type(a),a)
+b=float(a)
+print(type(b),b)

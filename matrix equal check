@@ -1,0 +1,11 @@
+A=[[1,2],[3,4]]
+B=[[5,6],[7,8]]
+flag=True
+for i in range(2):
+    for j in range(2):
+        if A[i][j]!=B[i][j]:
+            flag=False
+if flag==True:
+    print("matrices are equal")
+else:
+    print("matrices are not equal")

@@ -1,0 +1,10 @@
+A=[[1,2],[3,4]]
+maximum=A[0][0]
+minimum=A[0][0]
+for i in range(2):
+    for j in range(2):
+         if A[i][j]>maximum:
+             maximum=A[i][j]
+         if A[i][j]<minimum:
+             minimum=A[i][j]
+print(maximum+minimum)

@@ -1,0 +1,6 @@
+a="Okalhoma"
+b="Ohio"
+c="Chandigarh"
+print(a)
+print(b)
+print(c)

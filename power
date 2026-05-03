@@ -1,0 +1,4 @@
+work=float(input("Enter a number:"))
+time=int(input("Enter a number:"))
+power=work/time
+print(power)
